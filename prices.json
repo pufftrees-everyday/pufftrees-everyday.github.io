@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T08:01:49.985Z",
+  "generated": "2026-12-05T18:10:05.191Z",
   "source": "JustTCG (justtcg.com)",
   "game": "Sorcery: Contested Realm",
   "counts": {
@@ -437,7 +437,7 @@
       "market": 1.59
     },
     "Mix Aqua": {
-      "market": 3.37
+      "market": 3.38
     },
     "City of Souls": {
       "market": 13.5
@@ -473,7 +473,7 @@
       "market": 6.99
     },
     "Wormelow Tump": {
-      "market": 12.75
+      "market": 12.64
     },
     "Mix Terra": {
       "market": 3.19
@@ -496,11 +496,11 @@
     "Watery Grave": {
       "market": 11.88
     },
-    "Arctic Fox": {
-      "market": 11.86
-    },
     "Cradle of Etherrum": {
       "market": 11.75
+    },
+    "Arctic Fox": {
+      "market": 11.6
     },
     "Kairos the Archivist": {
       "market": 11.51
@@ -539,7 +539,7 @@
       "market": 2
     },
     "River of Flame": {
-      "market": 7.26
+      "market": 7.27
     },
     "Cerberus in Chains": {
       "market": 4.95
@@ -548,7 +548,7 @@
       "market": 2.2
     },
     "Gargantula": {
-      "market": 10.61
+      "market": 10.57
     },
     "Terraform": {
       "market": 10.5
@@ -566,7 +566,7 @@
       "market": 10.11
     },
     "Warp Spasm": {
-      "market": 3.57
+      "market": 3.51
     },
     "Earthquake (Preconstructed Deck)": {
       "market": 10
@@ -629,7 +629,7 @@
       "market": 1.94
     },
     "Saint of Redemption": {
-      "market": 8.63
+      "market": 8.57
     },
     "Duplicator": {
       "market": 8.5
@@ -787,11 +787,11 @@
     "Lone Wolf": {
       "market": 5.45
     },
-    "Arjaro Exorcist": {
-      "market": 5.42
-    },
     "Sturmgeist": {
-      "market": 5.41
+      "market": 5.44
+    },
+    "Arjaro Exorcist": {
+      "market": 5.43
     },
     "Spear of Destiny": {
       "market": 1.5
@@ -862,6 +862,9 @@
     "Thing in the Ice": {
       "market": 4.69
     },
+    "Askelon Phoenix": {
+      "market": 0.39
+    },
     "The Faerie Queene": {
       "market": 4.62
     },
@@ -924,9 +927,6 @@
     },
     "Slide": {
       "market": 4.3
-    },
-    "Askelon Phoenix": {
-      "market": 0.39
     },
     "Howl from Beyond": {
       "market": 4.26
@@ -1726,13 +1726,13 @@
     "Gnome Hollows": {
       "market": 0.45
     },
-    "Bureau of Occult Control": {
-      "market": 0.65
-    },
     "Lucid Dreamers": {
       "market": 0.65
     },
     "Drums of Doom (Preconstructed Deck)": {
+      "market": 0.64
+    },
+    "Bureau of Occult Control": {
       "market": 0.64
     },
     "Master Necromancer": {
@@ -1742,7 +1742,7 @@
       "market": 0.63
     },
     "Acid Rain": {
-      "market": 0.62
+      "market": 0.63
     },
     "Goswhit Helmet": {
       "market": 0.6
@@ -1802,7 +1802,7 @@
       "market": 0.4
     },
     "Shifting Sands": {
-      "market": 0.24
+      "market": 0.23
     },
     "Skirmishers of Mu": {
       "market": 0.27
@@ -1811,9 +1811,6 @@
       "market": 0.54
     },
     "Blightstone": {
-      "market": 0.54
-    },
-    "Plague Pits": {
       "market": 0.54
     },
     "Iceberg": {
@@ -1827,6 +1824,9 @@
     },
     "Stormy Seas": {
       "market": 0.21
+    },
+    "Plague Pits": {
+      "market": 0.52
     },
     "Cursed Land": {
       "market": 0.51
@@ -2123,7 +2123,7 @@
       "market": 0.16
     },
     "Lucky Charm": {
-      "market": 0.14
+      "market": 0.13
     },
     "Monster Hunter": {
       "market": 0.15
@@ -2545,9 +2545,6 @@
     "Vantage Hills": {
       "market": 0.26
     },
-    "Failed Mutation": {
-      "market": 0.26
-    },
     "Molten Maar": {
       "market": 0.26
     },
@@ -2582,6 +2579,9 @@
       "market": 0.25
     },
     "Begone!": {
+      "market": 0.25
+    },
+    "Failed Mutation": {
       "market": 0.25
     },
     "Faith Incarnate": {
@@ -2881,6 +2881,9 @@
     "Verdant Knight": {
       "market": 0.18
     },
+    "Avenging Angel": {
+      "market": 0.18
+    },
     "Dredge": {
       "market": 0.18
     },
@@ -2942,9 +2945,6 @@
       "market": 0.17
     },
     "Shatter Strike": {
-      "market": 0.17
-    },
-    "Avenging Angel": {
       "market": 0.17
     },
     "Bitter Departed": {
@@ -3403,6 +3403,9 @@
     "Silent Hills": {
       "market": 0.11
     },
+    "Smite": {
+      "market": 0.11
+    },
     "Troubled Town": {
       "market": 0.11
     },
@@ -3601,9 +3604,6 @@
     "Shoggoth": {
       "market": 0.1
     },
-    "Smite": {
-      "market": 0.1
-    },
     "Snallygaster": {
       "market": 0.1
     },
@@ -3718,7 +3718,7 @@
   },
   "foils": {
     "Philosopher's Stone": {
-      "market": 455.51
+      "market": 455.09
     },
     "Ruler of Thul": {
       "market": 86.34
@@ -3739,7 +3739,7 @@
       "market": 237.58
     },
     "Mirror Realm": {
-      "market": 137.89
+      "market": 137.8
     },
     "Avatar of Fire": {
       "market": 1011.67
@@ -5511,11 +5511,11 @@
     "Bleeding Skull": {
       "market": 12.42
     },
-    "Necromancer": {
-      "market": 12.29
-    },
     "Wings of Invention": {
       "market": 1.54
+    },
+    "Necromancer": {
+      "market": 12.23
     },
     "Fertile Earth": {
       "market": 12.18
@@ -7008,7 +7008,7 @@
       "market": 85
     },
     "Alpha - Booster Pack": {
-      "market": 64.86
+      "market": 64.61
     },
     "Occult Ritual (Pledge Pack)": {
       "market": 46.49
@@ -7160,7 +7160,7 @@
         "standard": 376.25
       },
       "Beta": {
-        "foil": 455.51,
+        "foil": 455.09,
         "standard": 89
       }
     },
@@ -7225,7 +7225,7 @@
         "standard": 83.84
       },
       "Beta": {
-        "foil": 137.89,
+        "foil": 137.8,
         "standard": 26.09
       }
     },
@@ -7489,7 +7489,7 @@
         "standard": 344.49
       },
       "Gothic": {
-        "foil": 12.29,
+        "foil": 12.23,
         "standard": 0.21
       }
     },
@@ -7540,7 +7540,7 @@
       },
       "Beta": {
         "foil": 70.79,
-        "standard": 7.26
+        "standard": 7.27
       }
     },
     "Orb of Ba'al Berith": {
@@ -7697,7 +7697,7 @@
       },
       "Beta": {
         "foil": 41.95,
-        "standard": 3.37
+        "standard": 3.38
       }
     },
     "Dream-Quest": {
@@ -8543,13 +8543,13 @@
     "Saint of Redemption": {
       "Gothic": {
         "foil": 109.1,
-        "standard": 8.63
+        "standard": 8.57
       }
     },
     "Gargantula": {
       "Gothic": {
         "foil": 108.74,
-        "standard": 10.61
+        "standard": 10.57
       }
     },
     "Draconian Bonekite": {
@@ -8951,7 +8951,7 @@
     "Sturmgeist": {
       "Gothic": {
         "foil": 75.76,
-        "standard": 5.41
+        "standard": 5.44
       }
     },
     "Ironclad": {
@@ -9072,7 +9072,7 @@
     "Wormelow Tump": {
       "Arthurian Legends": {
         "foil": 71.15,
-        "standard": 12.75
+        "standard": 12.64
       }
     },
     "Goat for Azazel": {
@@ -9260,7 +9260,7 @@
     "Arjaro Exorcist": {
       "Gothic": {
         "foil": 60.26,
-        "standard": 5.42
+        "standard": 5.43
       }
     },
     "Deathwish": {
@@ -9859,7 +9859,7 @@
     "Askelon Phoenix": {
       "Alpha": {
         "foil": 41.68,
-        "standard": 4.26
+        "standard": 4.62
       },
       "Beta": {
         "foil": 10.8,
@@ -11034,7 +11034,7 @@
     "Bureau of Occult Control": {
       "Gothic": {
         "foil": 22.31,
-        "standard": 0.65
+        "standard": 0.64
       }
     },
     "Iceberg": {
@@ -11154,7 +11154,7 @@
     "Acid Rain": {
       "Gothic": {
         "foil": 21.12,
-        "standard": 0.62
+        "standard": 0.63
       }
     },
     "Raise Dead": {
@@ -11270,7 +11270,7 @@
       },
       "Beta": {
         "foil": 2.62,
-        "standard": 0.24
+        "standard": 0.23
       }
     },
     "The White Death": {
@@ -11339,7 +11339,7 @@
     "Warp Spasm": {
       "Beta": {
         "foil": 19.07,
-        "standard": 3.57
+        "standard": 3.51
       },
       "Alpha": {
         "standard": 10.09
@@ -11811,7 +11811,7 @@
       },
       "Beta": {
         "foil": 1.68,
-        "standard": 0.14
+        "standard": 0.13
       }
     },
     "Font of Life": {
@@ -12352,11 +12352,6 @@
         "standard": 0.12
       }
     },
-    "Arctic Fox": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 11.86
-      }
-    },
     "Fade": {
       "Alpha": {
         "foil": 11.84,
@@ -12411,6 +12406,11 @@
       "Beta": {
         "foil": 3.44,
         "standard": 0.16
+      }
+    },
+    "Arctic Fox": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 11.6
       }
     },
     "Angry Mob": {
@@ -12833,7 +12833,7 @@
     "Plague Pits": {
       "Gothic": {
         "foil": 9.8,
-        "standard": 0.54
+        "standard": 0.52
       }
     },
     "Sir Agravaine": {
@@ -13313,7 +13313,7 @@
     "Failed Mutation": {
       "Gothic": {
         "foil": 7.17,
-        "standard": 0.26
+        "standard": 0.25
       }
     },
     "Sir Morien": {
@@ -13390,7 +13390,7 @@
     "Smite": {
       "Gothic": {
         "foil": 6.72,
-        "standard": 0.1
+        "standard": 0.11
       }
     },
     "Cranky Overseer": {
@@ -15010,7 +15010,7 @@
     "Avenging Angel": {
       "Gothic": {
         "foil": 1.75,
-        "standard": 0.17
+        "standard": 0.18
       }
     },
     "Frozen Horror": {
