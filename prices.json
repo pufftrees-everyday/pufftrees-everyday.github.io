@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:25:56.955Z",
+  "generated": "2026-12-19T17:12:13.056Z",
   "source": "JustTCG (justtcg.com)",
   "game": "Sorcery: Contested Realm",
   "counts": {
@@ -89,7 +89,7 @@
       "market": 84.71
     },
     "Mirror Realm": {
-      "market": 25.88
+      "market": 25.97
     },
     "Highland Princess": {
       "market": 27.35
@@ -196,11 +196,11 @@
     "Glastonbury Tor": {
       "market": 32.86
     },
+    "Moonsong Talagelum": {
+      "market": 32.36
+    },
     "Plague of Frogs": {
       "market": 14.72
-    },
-    "Moonsong Talagelum": {
-      "market": 31.92
     },
     "Queen of Midland": {
       "market": 3.76
@@ -434,7 +434,7 @@
       "market": 14
     },
     "Root Spider": {
-      "market": 1.89
+      "market": 1.93
     },
     "Draco Corvus": {
       "market": 13.96
@@ -2272,6 +2272,9 @@
     "Horn of Caerleon": {
       "market": 0.34
     },
+    "Sir Agravaine": {
+      "market": 0.34
+    },
     "Sir Gaheris": {
       "market": 0.34
     },
@@ -2312,9 +2315,6 @@
       "market": 0.33
     },
     "Major City": {
-      "market": 0.33
-    },
-    "Sir Agravaine": {
       "market": 0.33
     },
     "Sir Priamus": {
@@ -2953,9 +2953,6 @@
     "Order of the Pale Worm": {
       "market": 0.17
     },
-    "Pile of Skulls": {
-      "market": 0.17
-    },
     "Winter Nymph": {
       "market": 0.17
     },
@@ -3020,6 +3017,9 @@
       "market": 0.16
     },
     "Open Mausoleum": {
+      "market": 0.16
+    },
+    "Pile of Skulls": {
       "market": 0.16
     },
     "Wave of Eviction": {
@@ -3814,7 +3814,7 @@
       "market": 15
     },
     "River of Flame": {
-      "market": 71.04
+      "market": 71.3
     },
     "Orb of Ba'al Berith": {
       "market": 19.05
@@ -4060,7 +4060,7 @@
       "market": 144.97
     },
     "Ruins": {
-      "market": 56.35
+      "market": 57.48
     },
     "Grigori Rasputin": {
       "market": 142
@@ -4252,7 +4252,7 @@
       "market": 85.13
     },
     "Interrogator": {
-      "market": 83.7
+      "market": 83.95
     },
     "Peace Offering": {
       "market": 83.27
@@ -4270,7 +4270,7 @@
       "market": 81.23
     },
     "Selfsame Simulacrum": {
-      "market": 26.02
+      "market": 26.15
     },
     "Lighthouse": {
       "market": 34.26
@@ -4365,9 +4365,6 @@
     "The Lady of the Lake": {
       "market": 72.5
     },
-    "Valley of Delight": {
-      "market": 71.86
-    },
     "Grey Wolves": {
       "market": 15.94
     },
@@ -4376,6 +4373,9 @@
     },
     "Goat for Azazel": {
       "market": 70.62
+    },
+    "Valley of Delight": {
+      "market": 70.42
     },
     "Purgatory": {
       "market": 70.15
@@ -4398,9 +4398,6 @@
     "Wormelow Tump": {
       "market": 69.81
     },
-    "Death Dealer": {
-      "market": 68.93
-    },
     "Plate of the Whale": {
       "market": 68.55
     },
@@ -4409,6 +4406,9 @@
     },
     "Excalibur": {
       "market": 67.72
+    },
+    "Death Dealer": {
+      "market": 67.55
     },
     "Locusts of Illyria": {
       "market": 66.98
@@ -4656,11 +4656,11 @@
     "Karkemish Chimera": {
       "market": 3.09
     },
+    "King Arthur": {
+      "market": 42.86
+    },
     "The Ninth Legion": {
       "market": 42.34
-    },
-    "King Arthur": {
-      "market": 42
     },
     "Bull Demons of Adum": {
       "market": 4.03
@@ -6999,7 +6999,7 @@
       "market": 186.6
     },
     "Arthurian Legends Booster Box": {
-      "market": 133.01
+      "market": 132.89
     },
     "Druid (Box Topper) (Foil)": {
       "market": 99.99
@@ -7008,7 +7008,7 @@
       "market": 85
     },
     "Frost Mage vs Lavamancer Box": {
-      "market": 76.18
+      "market": 75.81
     },
     "Alpha - Booster Pack": {
       "market": 64.33
@@ -7234,7 +7234,7 @@
       },
       "Beta": {
         "foil": 137.18,
-        "standard": 25.88
+        "standard": 25.97
       }
     },
     "Dragonlord": {
@@ -7311,7 +7311,7 @@
         "standard": 488.26
       },
       "Arthurian Legends": {
-        "foil": 42,
+        "foil": 42.86,
         "standard": 7.35
       }
     },
@@ -7320,7 +7320,7 @@
         "standard": 480.79
       },
       "Beta": {
-        "foil": 68.93,
+        "foil": 67.55,
         "standard": 18.48
       }
     },
@@ -7474,7 +7474,7 @@
         "standard": 10.68
       },
       "Beta": {
-        "foil": 71.04,
+        "foil": 71.3,
         "standard": 7.43
       }
     },
@@ -7582,7 +7582,7 @@
     "Moonsong Talagelum": {
       "Dragonlord": {
         "foil": 279.85,
-        "standard": 31.92
+        "standard": 32.36
       }
     },
     "Witch": {
@@ -8147,7 +8147,7 @@
         "standard": 4.25
       },
       "Beta": {
-        "foil": 56.35,
+        "foil": 57.48,
         "standard": 3.09
       }
     },
@@ -8182,7 +8182,7 @@
         "standard": 27.35
       },
       "Alpha": {
-        "standard": 79.66
+        "standard": 78.07
       }
     },
     "Sinkhole": {
@@ -8580,7 +8580,7 @@
       },
       "Beta": {
         "foil": 10.97,
-        "standard": 1.89
+        "standard": 1.93
       }
     },
     "The Pallid Bust": {
@@ -8635,7 +8635,7 @@
     },
     "Interrogator": {
       "Gothic": {
-        "foil": 83.7,
+        "foil": 83.95,
         "standard": 0.48
       }
     },
@@ -8683,7 +8683,7 @@
         "standard": 6.24
       },
       "Beta": {
-        "foil": 26.02,
+        "foil": 26.15,
         "standard": 2.65
       }
     },
@@ -8904,12 +8904,6 @@
         "standard": 6.47
       }
     },
-    "Valley of Delight": {
-      "Arthurian Legends": {
-        "foil": 71.86,
-        "standard": 4.37
-      }
-    },
     "Grey Wolves": {
       "Alpha": {
         "foil": 70.98,
@@ -8930,6 +8924,12 @@
       "Gothic": {
         "foil": 70.62,
         "standard": 5.23
+      }
+    },
+    "Valley of Delight": {
+      "Arthurian Legends": {
+        "foil": 70.42,
+        "standard": 4.37
       }
     },
     "Purgatory": {
@@ -12884,7 +12884,7 @@
     "Sir Agravaine": {
       "Arthurian Legends": {
         "foil": 9.36,
-        "standard": 0.33
+        "standard": 0.34
       }
     },
     "Palliburrie Bats": {
@@ -15735,7 +15735,7 @@
     "Pile of Skulls": {
       "Gothic": {
         "foil": 0.94,
-        "standard": 0.17
+        "standard": 0.16
       }
     },
     "Duel": {
