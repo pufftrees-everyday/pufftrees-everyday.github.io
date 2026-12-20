@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T12:37:27.771Z",
+  "generated": "2026-12-20T19:24:48.661Z",
   "source": "JustTCG (justtcg.com)",
   "game": "Sorcery: Contested Realm",
   "counts": {
@@ -224,7 +224,7 @@
       "market": 28.9
     },
     "Pudge Butcher": {
-      "market": 0.54
+      "market": 0.52
     },
     "Star-seeds of Uhr": {
       "market": 5
@@ -314,7 +314,7 @@
       "market": 5.8
     },
     "Mesmerism": {
-      "market": 19.05
+      "market": 19.07
     },
     "Four Waters of Paradise": {
       "market": 19.02
@@ -362,7 +362,7 @@
       "market": 17.44
     },
     "Hounds of Ondaros": {
-      "market": 3.7
+      "market": 3.73
     },
     "Foot Soldier (River)": {
       "market": 17.11
@@ -400,11 +400,11 @@
     "Salt the Earth": {
       "market": 14.99
     },
+    "Amulet of Niniane": {
+      "market": 14.76
+    },
     "Kor Crematory": {
       "market": 14.71
-    },
-    "Amulet of Niniane": {
-      "market": 14.66
     },
     "Gilman House": {
       "market": 14.53
@@ -536,7 +536,7 @@
       "market": 11.12
     },
     "Cerberus in Chains": {
-      "market": 5
+      "market": 5.01
     },
     "Dragonlord's Lair": {
       "market": 11.04
@@ -812,7 +812,7 @@
       "market": 5.18
     },
     "Spear of Destiny": {
-      "market": 1.42
+      "market": 1.44
     },
     "Baba Yaga's Hut": {
       "market": 5.05
@@ -929,7 +929,7 @@
       "market": 4.22
     },
     "Deathspeaker": {
-      "market": 0.67
+      "market": 0.68
     },
     "Deliverance": {
       "market": 4.13
@@ -1610,7 +1610,7 @@
       "market": 0.6
     },
     "Grösse Poltergeist": {
-      "market": 0.31
+      "market": 0.32
     },
     "Kelp Cavern": {
       "market": 0.93
@@ -1811,7 +1811,7 @@
       "market": 0.18
     },
     "Skirmishers of Mu": {
-      "market": 0.25
+      "market": 0.28
     },
     "Stormy Seas": {
       "market": 0.2
@@ -2218,6 +2218,9 @@
     "Homecoming": {
       "market": 0.36
     },
+    "Necronomiconcert": {
+      "market": 0.36
+    },
     "Skeleton Mage": {
       "market": 0.36
     },
@@ -2321,9 +2324,6 @@
       "market": 0.33
     },
     "Cherubim": {
-      "market": 0.33
-    },
-    "Necronomiconcert": {
       "market": 0.33
     },
     "Shrike Orchard": {
@@ -2885,7 +2885,7 @@
       "market": 0.11
     },
     "Fade": {
-      "market": 0.11
+      "market": 0.12
     },
     "Ice Lance": {
       "market": 0.1
@@ -2918,9 +2918,6 @@
       "market": 0.17
     },
     "Wyvern": {
-      "market": 0.17
-    },
-    "Dispel": {
       "market": 0.17
     },
     "Abyssal Assault": {
@@ -2962,11 +2959,14 @@
     "Zap!": {
       "market": 0.17
     },
+    "Dispel": {
+      "market": 0.16
+    },
     "Extinguish": {
       "market": 0.1
     },
     "Scourge Zombies": {
-      "market": 0.11
+      "market": 0.12
     },
     "Arc Lightning": {
       "market": 0.16
@@ -3041,7 +3041,7 @@
       "market": 0.04
     },
     "Petrosian Cavalry": {
-      "market": 0.09
+      "market": 0.08
     },
     "Roaming Monster": {
       "market": 0.06
@@ -3999,11 +3999,11 @@
     "Mock Court": {
       "market": 170.75
     },
-    "Caelestis": {
-      "market": 161.72
-    },
     "The Void": {
       "market": 161.07
+    },
+    "Caelestis": {
+      "market": 160.76
     },
     "Cradle of Etherrum": {
       "market": 160.72
@@ -5209,7 +5209,7 @@
       "market": 18.59
     },
     "Flaming Sword": {
-      "market": 4.4
+      "market": 4.41
     },
     "Wildfire": {
       "market": 5.15
@@ -6987,7 +6987,7 @@
       "market": 730.72
     },
     "Dragonlord Box": {
-      "market": 442.6
+      "market": 435.85
     },
     "Beta - Booster Box": {
       "market": 222.93
@@ -6996,7 +6996,7 @@
       "market": 197.3
     },
     "Gothic Booster Box": {
-      "market": 186.51
+      "market": 186.64
     },
     "Arthurian Legends Booster Box": {
       "market": 133.12
@@ -7008,7 +7008,7 @@
       "market": 85
     },
     "Frost Mage vs Lavamancer Box": {
-      "market": 75.06
+      "market": 75.03
     },
     "Alpha - Booster Pack": {
       "market": 64.3
@@ -7524,7 +7524,7 @@
       },
       "Beta": {
         "foil": 14.3,
-        "standard": 1.42
+        "standard": 1.44
       }
     },
     "Battlemage": {
@@ -7991,16 +7991,16 @@
         "standard": 0.21
       }
     },
-    "Caelestis": {
-      "Dragonlord": {
-        "foil": 161.72,
-        "standard": 15.61
-      }
-    },
     "The Void": {
       "Gothic": {
         "foil": 161.07,
         "standard": 21.26
+      }
+    },
+    "Caelestis": {
+      "Dragonlord": {
+        "foil": 160.76,
+        "standard": 15.61
       }
     },
     "Cradle of Etherrum": {
@@ -8225,7 +8225,7 @@
     "Mesmerism": {
       "Arthurian Legends": {
         "foil": 130.74,
-        "standard": 19.05
+        "standard": 19.07
       }
     },
     "The Apex of Babel": {
@@ -8325,7 +8325,7 @@
       },
       "Beta": {
         "foil": 17.39,
-        "standard": 0.54
+        "standard": 0.52
       }
     },
     "River Rapids": {
@@ -8598,7 +8598,7 @@
     "Amulet of Niniane": {
       "Arthurian Legends": {
         "foil": 86.72,
-        "standard": 14.66
+        "standard": 14.76
       }
     },
     "Pirate Ship": {
@@ -9097,7 +9097,7 @@
     "Cerberus in Chains": {
       "Beta": {
         "foil": 61.46,
-        "standard": 5
+        "standard": 5.01
       },
       "Alpha": {
         "standard": 11.06
@@ -9231,7 +9231,7 @@
       },
       "Beta": {
         "foil": 3.5,
-        "standard": 0.31
+        "standard": 0.32
       }
     },
     "Wicked Witch": {
@@ -9349,7 +9349,7 @@
       },
       "Beta": {
         "foil": 12.85,
-        "standard": 3.7
+        "standard": 3.73
       }
     },
     "Disintegrate": {
@@ -9365,7 +9365,7 @@
     "Deathspeaker": {
       "Beta": {
         "foil": 51.89,
-        "standard": 0.67
+        "standard": 0.68
       },
       "Alpha": {
         "standard": 4.17
@@ -10755,7 +10755,7 @@
       },
       "Beta": {
         "foil": 4.92,
-        "standard": 0.25
+        "standard": 0.28
       }
     },
     "Aramos Mercenaries": {
@@ -10791,7 +10791,7 @@
       },
       "Beta": {
         "foil": 1.44,
-        "standard": 0.09
+        "standard": 0.08
       }
     },
     "Muck Lampreys": {
@@ -11367,7 +11367,7 @@
         "standard": 0.4
       },
       "Beta": {
-        "foil": 4.4,
+        "foil": 4.41,
         "standard": 0.28
       }
     },
@@ -11583,7 +11583,7 @@
       },
       "Beta": {
         "foil": 3.14,
-        "standard": 0.17
+        "standard": 0.16
       }
     },
     "Leap Attack": {
@@ -11811,7 +11811,7 @@
       },
       "Beta": {
         "foil": 1.15,
-        "standard": 0.11
+        "standard": 0.12
       }
     },
     "Remote Desert": {
@@ -12763,7 +12763,7 @@
       },
       "Beta": {
         "foil": 0.99,
-        "standard": 0.11
+        "standard": 0.12
       }
     },
     "King of the Realm (Preconstructed Deck)": {
@@ -13452,7 +13452,7 @@
     "Necronomiconcert": {
       "Gothic": {
         "foil": 6.49,
-        "standard": 0.33
+        "standard": 0.36
       }
     },
     "Sir Bedivere": {
