@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:26:18.187Z",
+  "generated": "2026-12-23T19:08:30.819Z",
   "source": "JustTCG (justtcg.com)",
   "game": "Sorcery: Contested Realm",
   "counts": {
@@ -284,7 +284,7 @@
       "market": 21.14
     },
     "The Manor at Daperyll Hill": {
-      "market": 20.62
+      "market": 20.58
     },
     "Haystack": {
       "market": 0.23
@@ -664,11 +664,11 @@
     "Craterize": {
       "market": 1.92
     },
-    "Research": {
-      "market": 7.31
-    },
     "Blaze of Glory": {
       "market": 7.27
+    },
+    "Research": {
+      "market": 7.24
     },
     "Blood Mana": {
       "market": 7.17
@@ -686,7 +686,7 @@
       "market": 6.75
     },
     "Chaoswish": {
-      "market": 6.7
+      "market": 6.71
     },
     "Feast for Crows": {
       "market": 6.65
@@ -791,7 +791,7 @@
       "market": 5.3
     },
     "Arjaro Exorcist": {
-      "market": 5.25
+      "market": 5.24
     },
     "Goat for Azazel": {
       "market": 5.23
@@ -1178,7 +1178,7 @@
       "market": 1.04
     },
     "Paladins of Bazia": {
-      "market": 2.68
+      "market": 2.67
     },
     "Shifting Sands (Preconstructed Deck)": {
       "market": 2.66
@@ -1261,14 +1261,14 @@
     "Replication": {
       "market": 0.41
     },
-    "Legion of Gall": {
-      "market": 2.15
-    },
     "Mountain Peaks": {
       "market": 1.09
     },
-    "Wizard's Den": {
+    "Legion of Gall": {
       "market": 2.13
+    },
+    "Wizard's Den": {
+      "market": 2.12
     },
     "Magellan Globe": {
       "market": 0.71
@@ -1279,14 +1279,14 @@
     "Purgatory": {
       "market": 2.02
     },
+    "Assorted Animals": {
+      "market": 1.74
+    },
     "Colicky Dragonettes (Preconstructed Deck)": {
       "market": 2
     },
     "Pirate Ship (Preconstructed Deck)": {
       "market": 1.99
-    },
-    "Assorted Animals": {
-      "market": 1.74
     },
     "Giant Shark": {
       "market": 0.28
@@ -1669,9 +1669,6 @@
     "Thunderstorm": {
       "market": 0.35
     },
-    "Winter River": {
-      "market": 0.84
-    },
     "Ironclad": {
       "market": 0.83
     },
@@ -1689,6 +1686,9 @@
     },
     "Standing Stones": {
       "market": 0.39
+    },
+    "Winter River": {
+      "market": 0.81
     },
     "Golden Dawn": {
       "market": 0.8
@@ -1718,7 +1718,7 @@
       "market": 0.32
     },
     "Gnome Hollows": {
-      "market": 0.49
+      "market": 0.46
     },
     "Bureau of Occult Control": {
       "market": 0.68
@@ -1967,7 +1967,7 @@
       "market": 0.19
     },
     "Headless Haunt": {
-      "market": 0.22
+      "market": 0.21
     },
     "Mountain Giant": {
       "market": 0.35
@@ -2284,6 +2284,9 @@
     "Horn of Caerleon": {
       "market": 0.34
     },
+    "Lugbog Cat": {
+      "market": 0.34
+    },
     "The Wild Hunt": {
       "market": 0.34
     },
@@ -2343,9 +2346,6 @@
     },
     "Sirian Templar": {
       "market": 0.2
-    },
-    "Lugbog Cat": {
-      "market": 0.32
     },
     "Cherubim": {
       "market": 0.32
@@ -3050,7 +3050,7 @@
       "market": 0.08
     },
     "Roaming Monster": {
-      "market": 0.07
+      "market": 0.08
     },
     "Snow Leopard": {
       "market": 0.08
@@ -3745,7 +3745,7 @@
       "market": 238.21
     },
     "Mirror Realm": {
-      "market": 137.72
+      "market": 137.88
     },
     "Dragonlord": {
       "market": 999.99
@@ -4494,6 +4494,9 @@
     "Feast for Crows": {
       "market": 57.82
     },
+    "Highland Falconer": {
+      "market": 13.33
+    },
     "De Vermis Mysteriis": {
       "market": 56.99
     },
@@ -4544,9 +4547,6 @@
     },
     "Corruptor": {
       "market": 53.92
-    },
-    "Highland Falconer": {
-      "market": 13.33
     },
     "Assorted Animals": {
       "market": 12.47
@@ -4897,7 +4897,7 @@
       "market": 30.8
     },
     "Giant Shark": {
-      "market": 3.3
+      "market": 3.32
     },
     "Landmass": {
       "market": 30.5
@@ -5649,6 +5649,9 @@
     "Ice Lance": {
       "market": 1.21
     },
+    "Plague Pits": {
+      "market": 10.22
+    },
     "Midland Army": {
       "market": 10.15
     },
@@ -5657,9 +5660,6 @@
     },
     "Arcade of Bones": {
       "market": 10.07
-    },
-    "Plague Pits": {
-      "market": 10.06
     },
     "Rimland Nomads": {
       "market": 0.86
@@ -5736,6 +5736,9 @@
     "Sedge Crabs": {
       "market": 0.78
     },
+    "Lugbog Cat": {
+      "market": 9.01
+    },
     "Highland Clansmen": {
       "market": 1.31
     },
@@ -5750,9 +5753,6 @@
     },
     "Arid Desert": {
       "market": 2.46
-    },
-    "Lugbog Cat": {
-      "market": 8.93
     },
     "Dhol Chants": {
       "market": 8.82
@@ -6264,6 +6264,9 @@
     "Lesser Blood Demon": {
       "market": 3.11
     },
+    "Funeral Pyre": {
+      "market": 3.1
+    },
     "Desecrator Kite": {
       "market": 3.09
     },
@@ -6275,9 +6278,6 @@
     },
     "Hillside Chapel": {
       "market": 3.05
-    },
-    "Funeral Pyre": {
-      "market": 3.04
     },
     "King's Council": {
       "market": 3.04
@@ -7014,7 +7014,7 @@
       "market": 85
     },
     "Frost Mage vs Lavamancer Box": {
-      "market": 72.02
+      "market": 72.01
     },
     "Alpha - Booster Pack": {
       "market": 64.3
@@ -7147,7 +7147,7 @@
     },
     "Bone Rabble": {
       "Store Alternate Art Promo": {
-        "foil": 20.21,
+        "foil": 20.15,
         "standard": 1.77
       }
     },
@@ -7229,7 +7229,7 @@
         "standard": 83.9
       },
       "Beta": {
-        "foil": 137.72,
+        "foil": 137.88,
         "standard": 26.62
       }
     },
@@ -8104,7 +8104,7 @@
     "Chaoswish": {
       "Gothic": {
         "foil": 150,
-        "standard": 6.7
+        "standard": 6.71
       }
     },
     "Infiltrate": {
@@ -8438,7 +8438,7 @@
     "The Manor at Daperyll Hill": {
       "Gothic": {
         "foil": 102.26,
-        "standard": 20.62
+        "standard": 20.58
       }
     },
     "Oasis": {
@@ -8950,7 +8950,7 @@
     "Legion of Gall": {
       "Gothic": {
         "foil": 70,
-        "standard": 2.15
+        "standard": 2.13
       }
     },
     "Golden Dawn": {
@@ -9019,7 +9019,7 @@
     "Arjaro Exorcist": {
       "Gothic": {
         "foil": 65.63,
-        "standard": 5.25
+        "standard": 5.24
       }
     },
     "Valley of Delight": {
@@ -9179,6 +9179,16 @@
         "standard": 6.65
       }
     },
+    "Highland Falconer": {
+      "Alpha": {
+        "foil": 57.57,
+        "standard": 2.78
+      },
+      "Beta": {
+        "foil": 13.33,
+        "standard": 1.39
+      }
+    },
     "De Vermis Mysteriis": {
       "Gothic": {
         "foil": 56.99,
@@ -9317,20 +9327,10 @@
         "standard": 0.41
       }
     },
-    "Highland Falconer": {
-      "Alpha": {
-        "foil": 53.69,
-        "standard": 2.78
-      },
-      "Beta": {
-        "foil": 13.33,
-        "standard": 1.39
-      }
-    },
     "Assorted Animals": {
       "Alpha": {
         "foil": 53.65,
-        "standard": 1.97
+        "standard": 2
       },
       "Beta": {
         "foil": 12.47,
@@ -9968,7 +9968,7 @@
       },
       "Beta": {
         "foil": 6.4,
-        "standard": 0.49
+        "standard": 0.46
       }
     },
     "Nightmare": {
@@ -10414,7 +10414,7 @@
         "standard": 1.96
       },
       "Beta": {
-        "foil": 3.3,
+        "foil": 3.32,
         "standard": 0.28
       }
     },
@@ -10657,7 +10657,7 @@
       },
       "Beta": {
         "foil": 2.02,
-        "standard": 0.22
+        "standard": 0.21
       }
     },
     "Rustic Village": {
@@ -10841,7 +10841,7 @@
     "Paladins of Bazia": {
       "Gothic": {
         "foil": 23.79,
-        "standard": 2.68
+        "standard": 2.67
       }
     },
     "Tufted Turtles": {
@@ -11289,7 +11289,7 @@
     "Wizard's Den": {
       "Arthurian Legends": {
         "foil": 19.5,
-        "standard": 2.13
+        "standard": 2.12
       }
     },
     "Lord of Fear": {
@@ -11865,7 +11865,7 @@
       },
       "Beta": {
         "foil": 1.06,
-        "standard": 0.07
+        "standard": 0.08
       }
     },
     "Telekinesis": {
@@ -12657,6 +12657,12 @@
         "standard": 0.1
       }
     },
+    "Plague Pits": {
+      "Gothic": {
+        "foil": 10.22,
+        "standard": 0.53
+      }
+    },
     "Midland Army": {
       "Beta": {
         "foil": 10.15,
@@ -12680,12 +12686,6 @@
       "Gothic": {
         "foil": 10.07,
         "standard": 0.5
-      }
-    },
-    "Plague Pits": {
-      "Gothic": {
-        "foil": 10.06,
-        "standard": 0.53
       }
     },
     "Rimland Nomads": {
@@ -12916,6 +12916,12 @@
         "standard": 0.07
       }
     },
+    "Lugbog Cat": {
+      "Arthurian Legends": {
+        "foil": 9.01,
+        "standard": 0.34
+      }
+    },
     "Highland Clansmen": {
       "Alpha": {
         "foil": 9,
@@ -12966,12 +12972,6 @@
     "Snapjaw Raptor": {
       "Frost Mage vs Lavamancer": {
         "standard": 8.94
-      }
-    },
-    "Lugbog Cat": {
-      "Arthurian Legends": {
-        "foil": 8.93,
-        "standard": 0.32
       }
     },
     "Dhol Chants": {
@@ -13274,11 +13274,6 @@
         "standard": 0.13
       }
     },
-    "Research": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 7.31
-      }
-    },
     "Den of Evil": {
       "Gothic": {
         "foil": 7.31,
@@ -13301,6 +13296,11 @@
       "Gothic": {
         "foil": 7.28,
         "standard": 0.5
+      }
+    },
+    "Research": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 7.24
       }
     },
     "Assimilator Snail": {
@@ -14232,6 +14232,12 @@
         "standard": 0.1
       }
     },
+    "Funeral Pyre": {
+      "Arthurian Legends": {
+        "foil": 3.1,
+        "standard": 0.28
+      }
+    },
     "Desecrator Kite": {
       "Gothic": {
         "foil": 3.09,
@@ -14257,12 +14263,6 @@
       "Gothic": {
         "foil": 3.05,
         "standard": 0.15
-      }
-    },
-    "Funeral Pyre": {
-      "Arthurian Legends": {
-        "foil": 3.04,
-        "standard": 0.28
       }
     },
     "King's Council": {
@@ -15899,11 +15899,6 @@
         "standard": 0.09
       }
     },
-    "Winter River": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 0.84
-      }
-    },
     "Keening Banshee": {
       "Arthurian Legends": {
         "foil": 0.83,
@@ -15920,6 +15915,11 @@
       "Arthurian Legends": {
         "foil": 0.83,
         "standard": 0.12
+      }
+    },
+    "Winter River": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 0.81
       }
     },
     "Enraged Familiar": {
