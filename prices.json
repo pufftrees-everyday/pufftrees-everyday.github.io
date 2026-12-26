@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:18:21.155Z",
+  "generated": "2026-12-26T17:45:16.038Z",
   "source": "JustTCG (justtcg.com)",
   "game": "Sorcery: Contested Realm",
   "counts": {
@@ -32,7 +32,7 @@
       "market": 89
     },
     "Ruler of Thul": {
-      "market": 16.96
+      "market": 16.84
     },
     "Avatar of Earth (Preconstructed Deck)": {
       "market": 268.81
@@ -116,7 +116,7 @@
       "market": 55.27
     },
     "Mock Court": {
-      "market": 52.84
+      "market": 52.43
     },
     "Returned King": {
       "market": 52
@@ -335,7 +335,7 @@
       "market": 18.55
     },
     "Gigantism": {
-      "market": 8.72
+      "market": 8.71
     },
     "Fields of Phyxis": {
       "market": 0.25
@@ -578,7 +578,7 @@
       "market": 5.92
     },
     "The Immortal Throne": {
-      "market": 1.82
+      "market": 1.81
     },
     "Dome of Osiros": {
       "market": 2.23
@@ -686,7 +686,7 @@
       "market": 6.69
     },
     "Feast for Crows": {
-      "market": 6.65
+      "market": 6.64
     },
     "Sir Pellinore": {
       "market": 6.61
@@ -850,11 +850,11 @@
     "Tabula Rasa": {
       "market": 4.72
     },
+    "The Faerie Queene": {
+      "market": 4.71
+    },
     "Putrid Presence": {
       "market": 4.7
-    },
-    "The Faerie Queene": {
-      "market": 4.66
     },
     "Vesuvius (Preconstructed Deck)": {
       "market": 4.63
@@ -1228,11 +1228,11 @@
     "Screaming Skull": {
       "market": 1.18
     },
+    "Blasphemy": {
+      "market": 2.39
+    },
     "Lava Elemental": {
       "market": 2.38
-    },
-    "Blasphemy": {
-      "market": 2.35
     },
     "Fireball": {
       "market": 0.2
@@ -3988,7 +3988,7 @@
       "market": 177.45
     },
     "Pathfinder": {
-      "market": 176.43
+      "market": 176.08
     },
     "Mobbed Court": {
       "market": 173.23
@@ -4524,6 +4524,9 @@
     "Craterize": {
       "market": 14.61
     },
+    "Archimago": {
+      "market": 54.98
+    },
     "Wrath of the Sea": {
       "market": 4.86
     },
@@ -4547,9 +4550,6 @@
     },
     "Assorted Animals": {
       "market": 12.59
-    },
-    "Archimago": {
-      "market": 53.56
     },
     "Purge Juggernaut": {
       "market": 3.01
@@ -6993,16 +6993,16 @@
       "market": 449.57
     },
     "Beta - Booster Box": {
-      "market": 233.1
+      "market": 232.22
     },
     "Sorcery: Contested Realm - Pledge Pack": {
       "market": 197.3
     },
     "Gothic Booster Box": {
-      "market": 180.57
+      "market": 180.14
     },
     "Arthurian Legends Booster Box": {
-      "market": 131.92
+      "market": 131.8
     },
     "Druid (Box Topper) (Foil)": {
       "market": 99.99
@@ -7011,7 +7011,7 @@
       "market": 85
     },
     "Frost Mage vs Lavamancer Box": {
-      "market": 71.79
+      "market": 71.68
     },
     "Alpha - Booster Pack": {
       "market": 64.3
@@ -7167,7 +7167,7 @@
       },
       "Beta": {
         "foil": 69.15,
-        "standard": 16.96
+        "standard": 16.84
       }
     },
     "Avatar of Water": {
@@ -7809,7 +7809,7 @@
       },
       "Beta": {
         "foil": 46.99,
-        "standard": 8.72
+        "standard": 8.71
       }
     },
     "Gilded Aegis": {
@@ -7940,7 +7940,7 @@
     },
     "Pathfinder": {
       "Beta": {
-        "foil": 176.43,
+        "foil": 176.08,
         "standard": 17.93
       },
       "Alpha": {
@@ -7962,7 +7962,7 @@
     "Mock Court": {
       "Promotional": {
         "foil": 170.75,
-        "standard": 52.84
+        "standard": 52.43
       }
     },
     "Seer": {
@@ -9186,7 +9186,7 @@
     "Feast for Crows": {
       "Arthurian Legends": {
         "foil": 57.04,
-        "standard": 6.65
+        "standard": 6.64
       }
     },
     "De Vermis Mysteriis": {
@@ -9259,6 +9259,12 @@
         "standard": 1.92
       }
     },
+    "Archimago": {
+      "Arthurian Legends": {
+        "foil": 54.98,
+        "standard": 0.55
+      }
+    },
     "Wrath of the Sea": {
       "Alpha": {
         "foil": 54.7,
@@ -9325,12 +9331,6 @@
       "Beta": {
         "foil": 12.59,
         "standard": 1.72
-      }
-    },
-    "Archimago": {
-      "Arthurian Legends": {
-        "foil": 53.56,
-        "standard": 0.55
       }
     },
     "Purge Juggernaut": {
@@ -9633,7 +9633,7 @@
     "Blasphemy": {
       "Gothic": {
         "foil": 45.19,
-        "standard": 2.35
+        "standard": 2.39
       }
     },
     "Lady Iseult": {
@@ -9824,7 +9824,7 @@
     "The Faerie Queene": {
       "Arthurian Legends": {
         "foil": 40.06,
-        "standard": 4.66
+        "standard": 4.71
       }
     },
     "East-West Dragon": {
@@ -12049,7 +12049,7 @@
     "The Immortal Throne": {
       "Beta": {
         "foil": 13.95,
-        "standard": 1.82
+        "standard": 1.81
       },
       "Alpha": {
         "standard": 9.75
