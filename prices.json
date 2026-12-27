@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T13:38:17.419Z",
+  "generated": "2026-12-27T19:53:04.794Z",
   "source": "JustTCG (justtcg.com)",
   "game": "Sorcery: Contested Realm",
   "counts": {
@@ -242,7 +242,7 @@
       "market": 26.42
     },
     "Imposter": {
-      "market": 25.65
+      "market": 25.66
     },
     "Sister Stefania": {
       "market": 25.41
@@ -349,14 +349,11 @@
     "Jack the Ripper": {
       "market": 17.73
     },
-    "The Inquisition": {
-      "market": 17.6
-    },
     "Archangel Gabriel": {
       "market": 17.44
     },
     "Hounds of Ondaros": {
-      "market": 4.07
+      "market": 4.08
     },
     "Foot Soldier (River)": {
       "market": 17.11
@@ -469,6 +466,9 @@
     "Wuthering Heights": {
       "market": 8.98
     },
+    "The Inquisition": {
+      "market": 12.55
+    },
     "Seven-League Boots": {
       "market": 3.87
     },
@@ -523,14 +523,14 @@
     "Doctor Demetrius": {
       "market": 11.28
     },
+    "Gargantula": {
+      "market": 11.22
+    },
     "Conqueror Worm": {
       "market": 0.69
     },
     "The Geistwood": {
       "market": 2.77
-    },
-    "Gargantula": {
-      "market": 11.13
     },
     "Cerberus in Chains": {
       "market": 5.09
@@ -547,11 +547,11 @@
     "Ultimate Horror": {
       "market": 5.51
     },
-    "Arctic Fox": {
-      "market": 10.89
-    },
     "Vesuvius": {
       "market": 2.38
+    },
+    "Arctic Fox": {
+      "market": 10.74
     },
     "River of Flame": {
       "market": 7.23
@@ -584,7 +584,7 @@
       "market": 1.81
     },
     "Dome of Osiros": {
-      "market": 2.23
+      "market": 2.22
     },
     "Army of the Dead": {
       "market": 9.33
@@ -596,7 +596,7 @@
       "market": 1.58
     },
     "Snapjaw Raptor": {
-      "market": 9.09
+      "market": 9.11
     },
     "Supervolcano": {
       "market": 9.05
@@ -614,7 +614,7 @@
       "market": 8.83
     },
     "Occult Ritual": {
-      "market": 1.13
+      "market": 1.14
     },
     "Nosferatu": {
       "market": 8.65
@@ -662,7 +662,7 @@
       "market": 7.44
     },
     "Blaze of Glory": {
-      "market": 7.28
+      "market": 7.3
     },
     "Nanurluk": {
       "market": 7.22
@@ -758,7 +758,7 @@
       "market": 5.75
     },
     "Twist of Fate": {
-      "market": 1.09
+      "market": 1.11
     },
     "Maelstrom": {
       "market": 1.72
@@ -767,7 +767,7 @@
       "market": 3.54
     },
     "Mother Nature": {
-      "market": 2.49
+      "market": 2.5
     },
     "Boulevard of Bones": {
       "market": 5.41
@@ -785,7 +785,7 @@
       "market": 5.28
     },
     "Arjaro Exorcist": {
-      "market": 5.24
+      "market": 5.23
     },
     "Goat for Azazel": {
       "market": 5.23
@@ -857,7 +857,7 @@
       "market": 4.63
     },
     "Askelon Phoenix": {
-      "market": 0.36
+      "market": 0.37
     },
     "Day of Judgment": {
       "market": 4.59
@@ -898,6 +898,9 @@
     "Swealand Longship": {
       "market": 4.3
     },
+    "Altar of Malachai": {
+      "market": 4.3
+    },
     "River Rapids": {
       "market": 3.63
     },
@@ -908,9 +911,6 @@
       "market": 4.28
     },
     "Avalanche": {
-      "market": 4.26
-    },
-    "Altar of Malachai": {
       "market": 4.26
     },
     "Howl from Beyond": {
@@ -926,7 +926,7 @@
       "market": 4.21
     },
     "Deathspeaker": {
-      "market": 0.72
+      "market": 0.73
     },
     "Defiler Spire": {
       "market": 4.09
@@ -1019,7 +1019,7 @@
       "market": 3.57
     },
     "Bottomless Pit": {
-      "market": 1.71
+      "market": 1.74
     },
     "Broceliande": {
       "market": 3.51
@@ -1103,12 +1103,12 @@
       "market": 1.2
     },
     "Elementalist": {
-      "market": 0.8
-    },
-    "Lifewish": {
-      "market": 3
+      "market": 0.81
     },
     "Peace Offering": {
+      "market": 3.01
+    },
+    "Lifewish": {
       "market": 3
     },
     "Varistus the Evictor": {
@@ -1148,7 +1148,7 @@
       "market": 1.07
     },
     "Highland Falconer": {
-      "market": 1.41
+      "market": 1.42
     },
     "Stiff-pitch Witch": {
       "market": 2.76
@@ -1190,7 +1190,7 @@
       "market": 2.6
     },
     "Riddle Sphinx": {
-      "market": 0.51
+      "market": 0.53
     },
     "Craterize (Preconstructed Deck)": {
       "market": 2.54
@@ -1234,9 +1234,6 @@
     "Blasphemy": {
       "market": 2.39
     },
-    "Lava Elemental": {
-      "market": 2.38
-    },
     "Fireball": {
       "market": 0.2
     },
@@ -1255,6 +1252,9 @@
     "Dust Devil": {
       "market": 2.25
     },
+    "Lava Elemental": {
+      "market": 2.24
+    },
     "Silence": {
       "market": 0.67
     },
@@ -1271,7 +1271,7 @@
       "market": 2.12
     },
     "Legion of Gall": {
-      "market": 2.1
+      "market": 2.08
     },
     "Magellan Globe": {
       "market": 0.71
@@ -1346,7 +1346,7 @@
       "market": 1.75
     },
     "Astral Alcazar": {
-      "market": 0.42
+      "market": 0.44
     },
     "Edge of the World": {
       "market": 0.45
@@ -1490,7 +1490,7 @@
       "market": 0.4
     },
     "Scorched Earth": {
-      "market": 0.43
+      "market": 0.44
     },
     "Autumn Unicorn (Preconstructed Deck)": {
       "market": 1.07
@@ -1502,7 +1502,7 @@
       "market": 0.31
     },
     "Meteor Shower": {
-      "market": 0.33
+      "market": 0.34
     },
     "Wicked Witch": {
       "market": 0.36
@@ -1564,9 +1564,6 @@
     "Undertow (Preconstructed Deck)": {
       "market": 0.99
     },
-    "Landslide": {
-      "market": 0.99
-    },
     "Candlemas Monks": {
       "market": 0.68
     },
@@ -1581,6 +1578,9 @@
     },
     "Land Deed": {
       "market": 0.59
+    },
+    "Landslide": {
+      "market": 0.95
     },
     "Guile Sirens (Preconstructed Deck)": {
       "market": 0.94
@@ -2266,9 +2266,6 @@
     "Clairvoyant": {
       "market": 0.35
     },
-    "Golgor": {
-      "market": 0.35
-    },
     "Bridge Troll": {
       "market": 0.17
     },
@@ -2296,6 +2293,9 @@
     "The Wild Hunt": {
       "market": 0.34
     },
+    "Golgor": {
+      "market": 0.34
+    },
     "Iron Maiden": {
       "market": 0.34
     },
@@ -2315,7 +2315,7 @@
       "market": 0.17
     },
     "Psionic Blast": {
-      "market": 0.16
+      "market": 0.17
     },
     "Tufted Turtles": {
       "market": 0.13
@@ -3751,7 +3751,7 @@
       "market": 30
     },
     "Donnybrook Inn": {
-      "market": 17.68
+      "market": 17.69
     },
     "Avatar of Fire": {
       "market": 923.33
@@ -4135,7 +4135,7 @@
       "market": 115
     },
     "Whirling Blades": {
-      "market": 42.98
+      "market": 42.85
     },
     "Bladedancer": {
       "market": 110.6
@@ -4497,6 +4497,9 @@
     "Nimbus Jinn": {
       "market": 4.48
     },
+    "Mismanaged Mortuary": {
+      "market": 56.83
+    },
     "White Hart": {
       "market": 56.53
     },
@@ -4505,9 +4508,6 @@
     },
     "Archimago": {
       "market": 56.04
-    },
-    "Mismanaged Mortuary": {
-      "market": 55.71
     },
     "Grösse Poltergeist": {
       "market": 3.5
@@ -4552,7 +4552,7 @@
       "market": 12.85
     },
     "Daperyll Vampire": {
-      "market": 24.03
+      "market": 24.17
     },
     "Disintegrate": {
       "market": 26.36
@@ -4570,7 +4570,7 @@
       "market": 22.8
     },
     "Mirage": {
-      "market": 17.09
+      "market": 17.46
     },
     "Fey Changeling": {
       "market": 5.37
@@ -4777,7 +4777,7 @@
       "market": 3.71
     },
     "Poisonous Dagger": {
-      "market": 2.61
+      "market": 2.58
     },
     "Sneak Thief": {
       "market": 3.81
@@ -4810,7 +4810,7 @@
       "market": 15.59
     },
     "Quarrelsome Kobolds": {
-      "market": 23.7
+      "market": 24.17
     },
     "Vril Revenant": {
       "market": 4.18
@@ -4875,6 +4875,9 @@
     "Sir Pellinore": {
       "market": 31.55
     },
+    "Landmass": {
+      "market": 31.14
+    },
     "Maddening Bells": {
       "market": 5.27
     },
@@ -4886,9 +4889,6 @@
     },
     "Giant Shark": {
       "market": 3.32
-    },
-    "Landmass": {
-      "market": 30.5
     },
     "Avalon": {
       "market": 30.26
@@ -5050,7 +5050,7 @@
       "market": 7.56
     },
     "Blaze": {
-      "market": 3.04
+      "market": 3.02
     },
     "Porcupine Pufferfish": {
       "market": 2.43
@@ -5194,7 +5194,7 @@
       "market": 1.56
     },
     "Gift of the Serpent": {
-      "market": 19.07
+      "market": 19.01
     },
     "Shield Wall": {
       "market": 1.07
@@ -5260,7 +5260,7 @@
       "market": 1.73
     },
     "Dispel": {
-      "market": 3.17
+      "market": 3.18
     },
     "Buried Treasure": {
       "market": 1.87
@@ -5493,14 +5493,14 @@
     "Old Salt Anchorman": {
       "market": 1.04
     },
+    "Mountain Peaks": {
+      "market": 12.79
+    },
     "Blood Ravens": {
       "market": 1.89
     },
     "Kite Archer": {
       "market": 2.99
-    },
-    "Mountain Peaks": {
-      "market": 12.59
     },
     "Cherubim": {
       "market": 12.47
@@ -6046,7 +6046,7 @@
       "market": 5.17
     },
     "Skeleton Mage": {
-      "market": 5.15
+      "market": 5.17
     },
     "Grand Old Boar": {
       "market": 5.09
@@ -6417,13 +6417,13 @@
     "Ferryman's Coin": {
       "market": 2.35
     },
-    "Vandal Imp": {
-      "market": 2.34
-    },
     "Snowball": {
       "market": 2.31
     },
     "Sewer Rats": {
+      "market": 2.31
+    },
+    "Vandal Imp": {
       "market": 2.31
     },
     "Eltham Townsfolk": {
@@ -6663,10 +6663,10 @@
     "Bog": {
       "market": 1.36
     },
-    "Tactical Move": {
-      "market": 1.36
-    },
     "Castle Haunt": {
+      "market": 1.35
+    },
+    "Tactical Move": {
       "market": 1.35
     },
     "Mudslide": {
@@ -6687,9 +6687,6 @@
     "Bonfire": {
       "market": 1.26
     },
-    "Forge": {
-      "market": 1.26
-    },
     "Common Village": {
       "market": 1.25
     },
@@ -6707,6 +6704,9 @@
     },
     "Knighthood": {
       "market": 1.22
+    },
+    "Forge": {
+      "market": 1.21
     },
     "Pigs of the Sounder": {
       "market": 1.2
@@ -7014,7 +7014,7 @@
       "market": 85
     },
     "Frost Mage vs Lavamancer Box": {
-      "market": 71.66
+      "market": 71.62
     },
     "Alpha - Booster Pack": {
       "market": 64.3
@@ -7240,7 +7240,7 @@
         "standard": 9.18
       },
       "Beta": {
-        "foil": 17.68,
+        "foil": 17.69,
         "standard": 1.58
       }
     },
@@ -7425,7 +7425,7 @@
     "Imposter": {
       "Gothic": {
         "foil": 333.96,
-        "standard": 25.65
+        "standard": 25.66
       }
     },
     "River of Flame": {
@@ -7582,7 +7582,7 @@
       },
       "Beta": {
         "foil": 56.87,
-        "standard": 0.8
+        "standard": 0.81
       }
     },
     "Witch": {
@@ -7625,7 +7625,7 @@
       },
       "Beta": {
         "foil": 13.32,
-        "standard": 1.13
+        "standard": 1.14
       }
     },
     "The Four Elementals Preconstructed Deck: Fire": {
@@ -7646,7 +7646,7 @@
       },
       "Beta": {
         "foil": 21.26,
-        "standard": 2.23
+        "standard": 2.22
       }
     },
     "City of Plenty": {
@@ -8267,7 +8267,7 @@
       },
       "Beta": {
         "foil": 11.99,
-        "standard": 1.71
+        "standard": 1.74
       }
     },
     "Windmill": {
@@ -8314,7 +8314,7 @@
         "standard": 3.97
       },
       "Beta": {
-        "foil": 42.98,
+        "foil": 42.85,
         "standard": 4.53
       }
     },
@@ -8343,7 +8343,7 @@
     "Gargantula": {
       "Gothic": {
         "foil": 108.13,
-        "standard": 11.13
+        "standard": 11.22
       }
     },
     "Saint of Redemption": {
@@ -8408,7 +8408,7 @@
     "The Inquisition": {
       "Gothic": {
         "foil": 99.75,
-        "standard": 17.6
+        "standard": 12.55
       }
     },
     "Rest in Peace": {
@@ -8424,7 +8424,7 @@
     "Blaze of Glory": {
       "Gothic": {
         "foil": 99,
-        "standard": 7.28
+        "standard": 7.3
       }
     },
     "Common Sense": {
@@ -8483,7 +8483,7 @@
     "Screaming Skull": {
       "Alpha": {
         "foil": 90.7,
-        "standard": 2.4
+        "standard": 2.39
       },
       "Beta": {
         "foil": 9.99,
@@ -8601,7 +8601,7 @@
     "Altar of Malachai": {
       "Gothic": {
         "foil": 85.13,
-        "standard": 4.26
+        "standard": 4.3
       }
     },
     "Blink": {
@@ -8616,7 +8616,7 @@
     "Peace Offering": {
       "Gothic": {
         "foil": 83.27,
-        "standard": 3
+        "standard": 3.01
       }
     },
     "Merlin": {
@@ -8771,7 +8771,7 @@
       },
       "Beta": {
         "foil": 6.23,
-        "standard": 0.51
+        "standard": 0.53
       }
     },
     "The Black Plague": {
@@ -8878,7 +8878,7 @@
     "Legion of Gall": {
       "Gothic": {
         "foil": 70,
-        "standard": 2.1
+        "standard": 2.08
       }
     },
     "Watery Grave": {
@@ -9000,7 +9000,7 @@
     "Arjaro Exorcist": {
       "Gothic": {
         "foil": 64.11,
-        "standard": 5.24
+        "standard": 5.23
       }
     },
     "The Great Famine": {
@@ -9177,6 +9177,12 @@
         "standard": 0.48
       }
     },
+    "Mismanaged Mortuary": {
+      "Gothic": {
+        "foil": 56.83,
+        "standard": 0.83
+      }
+    },
     "White Hart": {
       "Arthurian Legends": {
         "foil": 56.53,
@@ -9193,12 +9199,6 @@
       "Arthurian Legends": {
         "foil": 56.04,
         "standard": 0.55
-      }
-    },
-    "Mismanaged Mortuary": {
-      "Gothic": {
-        "foil": 55.71,
-        "standard": 0.83
       }
     },
     "Grösse Poltergeist": {
@@ -9292,7 +9292,7 @@
       },
       "Beta": {
         "foil": 13.37,
-        "standard": 1.41
+        "standard": 1.42
       }
     },
     "Assorted Animals": {
@@ -9322,7 +9322,7 @@
       },
       "Beta": {
         "foil": 12.85,
-        "standard": 4.07
+        "standard": 4.08
       }
     },
     "Daperyll Vampire": {
@@ -9331,7 +9331,7 @@
         "standard": 2.45
       },
       "Beta": {
-        "foil": 24.03,
+        "foil": 24.17,
         "standard": 1.46
       }
     },
@@ -9348,7 +9348,7 @@
     "Deathspeaker": {
       "Beta": {
         "foil": 51.89,
-        "standard": 0.72
+        "standard": 0.73
       },
       "Alpha": {
         "standard": 4.17
@@ -9382,7 +9382,7 @@
         "standard": 3.36
       },
       "Beta": {
-        "foil": 17.09,
+        "foil": 17.46,
         "standard": 1.49
       }
     },
@@ -9551,7 +9551,7 @@
     },
     "Sorcerer": {
       "Promotional": {
-        "standard": 46.9
+        "standard": 46.91
       },
       "Beta": {
         "foil": 1.83,
@@ -9692,7 +9692,7 @@
       },
       "Beta": {
         "foil": 10,
-        "standard": 0.36
+        "standard": 0.37
       }
     },
     "Divine Healing": {
@@ -9770,7 +9770,7 @@
       },
       "Beta": {
         "foil": 6.65,
-        "standard": 0.42
+        "standard": 0.44
       }
     },
     "Magellan Globe": {
@@ -9826,7 +9826,7 @@
       },
       "Beta": {
         "foil": 3.47,
-        "standard": 0.43
+        "standard": 0.44
       }
     },
     "Black Obelisk": {
@@ -10022,7 +10022,7 @@
         "standard": 0.49
       },
       "Beta": {
-        "foil": 2.61,
+        "foil": 2.58,
         "standard": 0.24
       }
     },
@@ -10125,7 +10125,7 @@
         "standard": 0.56
       },
       "Beta": {
-        "foil": 23.7,
+        "foil": 24.17,
         "standard": 0.45
       }
     },
@@ -10322,13 +10322,22 @@
       },
       "Beta": {
         "foil": 4.59,
-        "standard": 0.33
+        "standard": 0.34
       }
     },
     "Sir Pellinore": {
       "Arthurian Legends": {
         "foil": 31.55,
         "standard": 6.68
+      }
+    },
+    "Landmass": {
+      "Gothic": {
+        "foil": 31.14,
+        "standard": 0.21
+      },
+      "Frost Mage vs Lavamancer": {
+        "standard": 0.39
       }
     },
     "Maddening Bells": {
@@ -10369,15 +10378,6 @@
       "Beta": {
         "foil": 3.32,
         "standard": 0.28
-      }
-    },
-    "Landmass": {
-      "Gothic": {
-        "foil": 30.5,
-        "standard": 0.21
-      },
-      "Frost Mage vs Lavamancer": {
-        "standard": 0.39
       }
     },
     "Avalon": {
@@ -10843,7 +10843,7 @@
         "standard": 0.33
       },
       "Beta": {
-        "foil": 3.04,
+        "foil": 3.02,
         "standard": 0.27
       }
     },
@@ -11292,7 +11292,7 @@
     },
     "Gift of the Serpent": {
       "Gothic": {
-        "foil": 19.07,
+        "foil": 19.01,
         "standard": 0.15
       }
     },
@@ -11392,7 +11392,7 @@
     "Twist of Fate": {
       "Beta": {
         "foil": 18.2,
-        "standard": 1.09
+        "standard": 1.11
       },
       "Alpha": {
         "standard": 5.75
@@ -11512,7 +11512,7 @@
         "standard": 0.16
       },
       "Beta": {
-        "foil": 3.17,
+        "foil": 3.18,
         "standard": 0.17
       }
     },
@@ -11670,7 +11670,7 @@
     "Mother Nature": {
       "Beta": {
         "foil": 16.09,
-        "standard": 2.49
+        "standard": 2.5
       },
       "Alpha": {
         "standard": 5.58
@@ -12061,7 +12061,7 @@
       },
       "Beta": {
         "foil": 1.61,
-        "standard": 0.16
+        "standard": 0.17
       }
     },
     "Sir Lamorak": {
@@ -12196,6 +12196,15 @@
         "standard": 0.09
       }
     },
+    "Mountain Peaks": {
+      "Gothic": {
+        "foil": 12.79,
+        "standard": 2.14
+      },
+      "Frost Mage vs Lavamancer": {
+        "standard": 1.06
+      }
+    },
     "Blood Ravens": {
       "Alpha": {
         "foil": 12.74,
@@ -12214,15 +12223,6 @@
       "Beta": {
         "foil": 2.99,
         "standard": 0.2
-      }
-    },
-    "Mountain Peaks": {
-      "Gothic": {
-        "foil": 12.59,
-        "standard": 2.14
-      },
-      "Frost Mage vs Lavamancer": {
-        "standard": 1.06
       }
     },
     "Cherubim": {
@@ -12514,11 +12514,6 @@
         "standard": 0.1
       }
     },
-    "Arctic Fox": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 10.89
-      }
-    },
     "Scarecrow": {
       "Alpha": {
         "foil": 10.88,
@@ -12562,6 +12557,11 @@
       "Beta": {
         "foil": 0.93,
         "standard": 0.1
+      }
+    },
+    "Arctic Fox": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 10.74
       }
     },
     "Coy Nixie": {
@@ -12872,6 +12872,11 @@
         "standard": 0.78
       }
     },
+    "Snapjaw Raptor": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 9.11
+      }
+    },
     "Palliburrie Bats": {
       "Alpha": {
         "foil": 9.09,
@@ -12880,11 +12885,6 @@
       "Beta": {
         "foil": 1.7,
         "standard": 0.17
-      }
-    },
-    "Snapjaw Raptor": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 9.09
       }
     },
     "Supervolcano": {
@@ -13290,7 +13290,7 @@
     "Golgor": {
       "Gothic": {
         "foil": 7.22,
-        "standard": 0.35
+        "standard": 0.34
       }
     },
     "Corpse Catapult": {
@@ -13665,7 +13665,7 @@
     },
     "Skeleton Mage": {
       "Gothic": {
-        "foil": 5.15,
+        "foil": 5.17,
         "standard": 0.36
       }
     },
@@ -14615,11 +14615,6 @@
         "standard": 2.41
       }
     },
-    "Lava Elemental": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 2.38
-      }
-    },
     "Bound Spirit": {
       "Gothic": {
         "foil": 2.36,
@@ -14638,12 +14633,6 @@
         "standard": 0.15
       }
     },
-    "Vandal Imp": {
-      "Gothic": {
-        "foil": 2.34,
-        "standard": 0.1
-      }
-    },
     "Snowball": {
       "Arthurian Legends": {
         "foil": 2.31,
@@ -14651,6 +14640,12 @@
       }
     },
     "Sewer Rats": {
+      "Gothic": {
+        "foil": 2.31,
+        "standard": 0.1
+      }
+    },
+    "Vandal Imp": {
       "Gothic": {
         "foil": 2.31,
         "standard": 0.1
@@ -14706,6 +14701,11 @@
       "Gothic": {
         "foil": 2.25,
         "standard": 0.22
+      }
+    },
+    "Lava Elemental": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 2.24
       }
     },
     "Static Servant": {
@@ -15227,16 +15227,16 @@
         "standard": 0.15
       }
     },
-    "Tactical Move": {
-      "Arthurian Legends": {
-        "foil": 1.36,
-        "standard": 0.15
-      }
-    },
     "Castle Haunt": {
       "Arthurian Legends": {
         "foil": 1.35,
         "standard": 0.17
+      }
+    },
+    "Tactical Move": {
+      "Arthurian Legends": {
+        "foil": 1.35,
+        "standard": 0.15
       }
     },
     "Upwelling (Preconstructed Deck)": {
@@ -15283,12 +15283,6 @@
       "Arthurian Legends": {
         "foil": 1.26,
         "standard": 0.13
-      }
-    },
-    "Forge": {
-      "Arthurian Legends": {
-        "foil": 1.26,
-        "standard": 0.12
       }
     },
     "Snow Leopard (Preconstructed Deck)": {
@@ -15345,6 +15339,12 @@
     "Slag Slug": {
       "Frost Mage vs Lavamancer": {
         "standard": 1.22
+      }
+    },
+    "Forge": {
+      "Arthurian Legends": {
+        "foil": 1.21,
+        "standard": 0.12
       }
     },
     "Pigs of the Sounder": {
@@ -15632,11 +15632,6 @@
         "standard": 0.05
       }
     },
-    "Landslide": {
-      "Frost Mage vs Lavamancer": {
-        "standard": 0.99
-      }
-    },
     "Iron Man Talus": {
       "Arthurian Legends": {
         "foil": 0.98,
@@ -15677,6 +15672,11 @@
       "Arthurian Legends": {
         "foil": 0.95,
         "standard": 0.07
+      }
+    },
+    "Landslide": {
+      "Frost Mage vs Lavamancer": {
+        "standard": 0.95
       }
     },
     "Guile Sirens (Preconstructed Deck)": {
